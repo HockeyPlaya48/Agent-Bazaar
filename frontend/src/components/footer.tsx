@@ -60,6 +60,12 @@ export function Footer() {
                   {link.label}
                 </Link>
               ))}
+              <a
+                href="mailto:nexus2026@agentmail.to"
+                className="text-sm text-zinc-400 transition-colors hover:text-zinc-200"
+              >
+                Support
+              </a>
             </div>
           </div>
         </div>

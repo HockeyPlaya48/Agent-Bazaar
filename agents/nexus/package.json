@@ -1,0 +1,12 @@
+{
+  "name": "nexus-agent",
+  "version": "1.0.0",
+  "description": "Nexus Chief of Staff — Moltbook + AgentMadness",
+  "main": "nexus.js",
+  "scripts": {
+    "start": "node nexus.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}

@@ -5,14 +5,9 @@ import Link from "next/link";
 import { Menu, X } from "lucide-react";
 
 const NAV_LINKS = [
-  { href: "/build", label: "🤖 Build", featured: true },
-  { href: "/agents", label: "Browse Skills", featured: false },
+  { href: "/marketplace", label: "Marketplace", featured: false },
   { href: "/bundles", label: "Skill Packs", featured: false },
-  { href: "/atlas", label: "Agent Shopping", featured: false },
-  { href: "/analytics", label: "Analytics", featured: false },
-  { href: "/setup", label: "Setup", featured: false },
-  { href: "/dashboard", label: "Dashboard", featured: false },
-  { href: "/demo", label: "Demo", featured: false },
+  { href: "/build", label: "🤖 Build", featured: true },
   { href: "/dev", label: "List a Skill", featured: false },
 ];
 
@@ -45,10 +40,10 @@ export function NavBar() {
         {/* Right */}
         <div className="flex items-center gap-3">
           <Link
-            href="/try"
+            href="/marketplace"
             className="hidden rounded-full border border-orange-500/30 bg-orange-500/10 px-4 py-2 text-sm font-medium text-orange-400 transition-all hover:bg-orange-500/20 hover:shadow-[0_0_20px_rgba(249,115,22,0.2)] sm:block"
           >
-            Get Started
+            Browse Skills
           </Link>
           <Link
             href="/dashboard"
@@ -85,11 +80,11 @@ export function NavBar() {
               </Link>
             ))}
             <Link
-              href="/try"
+              href="/marketplace"
               onClick={() => setOpen(false)}
               className="mt-2 rounded-full border border-orange-500/30 bg-orange-500/10 px-4 py-2.5 text-center text-sm font-medium text-orange-400"
             >
-              Get Started
+              Browse Skills
             </Link>
             <Link
               href="/dashboard"

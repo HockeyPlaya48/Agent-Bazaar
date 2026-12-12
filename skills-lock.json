@@ -5,6 +5,46 @@
       "source": "HockeyPlaya48/Agent-Bazaar",
       "sourceType": "github",
       "computedHash": "5e172cd5ae5876ca0ef208fe09e147cc1d60f4143f621fff419cfaf2df284aa6"
+    },
+    "nansen-general-search": {
+      "source": "nansen-ai/nansen-cli",
+      "sourceType": "github",
+      "computedHash": "12fc2992a985044fe8684ce750576445f9d9f1342610b96bd84fd99c45c7ca38"
+    },
+    "nansen-holder-analysis": {
+      "source": "nansen-ai/nansen-cli",
+      "sourceType": "github",
+      "computedHash": "bfdec0b8d31da131bb7aa508c96019e81ba21f54c309296060b2757ee7501416"
+    },
+    "nansen-portfolio-tracker": {
+      "source": "nansen-ai/nansen-cli",
+      "sourceType": "github",
+      "computedHash": "e76d072f63b285452468319003c6a1da1068e1ddeaf58f1b372aa59e6e54a2f6"
+    },
+    "nansen-prediction-markets": {
+      "source": "nansen-ai/nansen-cli",
+      "sourceType": "github",
+      "computedHash": "54d635a62d8802b6fed41c25be83aa75e515079a3fbc3d93c71c5f68678641df"
+    },
+    "nansen-smart-money-alpha": {
+      "source": "nansen-ai/nansen-cli",
+      "sourceType": "github",
+      "computedHash": "5b28dda9f9e2ba8e57c3879ebeac8559c5cb7d0ec64d94aa2505b9b1165ce26a"
+    },
+    "nansen-smart-money-tracker": {
+      "source": "nansen-ai/nansen-cli",
+      "sourceType": "github",
+      "computedHash": "b562623a8c15edc21ab4d231a86407ebfc2d90112f3936cd85e2ee0353010bd7"
+    },
+    "nansen-token-research": {
+      "source": "nansen-ai/nansen-cli",
+      "sourceType": "github",
+      "computedHash": "3190a57f136ea44c3a872e8a730e2878a5c1c9b99c6d291bc490db2761905fc9"
+    },
+    "nansen-trading": {
+      "source": "nansen-ai/nansen-cli",
+      "sourceType": "github",
+      "computedHash": "2f73e473a55f0a2d0a7743cc43e9c1b23b3f57d5b2fa41e5bed68fb4220b60f5"
     }
   }
 }
